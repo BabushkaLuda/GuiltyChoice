@@ -14,7 +14,7 @@ func get_random(s []string) string {
 }
 
 func help() {
-	fmt.Println("Использование: \n\tacpr - выбор из песонажей acpr\n\txrd - выбор из песонажей xrd\n\tstrive - выбор из песонажей strive")
+	fmt.Println("Использование: \n\tacpr - выбор из персонажей acpr\n\txrd - выбор из персонажей xrd\n\tstrive - выбор из персонажей strive")
 }
 
 func main() {
